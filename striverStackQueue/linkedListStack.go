@@ -44,8 +44,8 @@ func (s *ListStack) IsEmpty() bool {
 	return s.top == nil
 }
 
-func (s *ListStack) PrintStack() {
-	curr := s.top
+func PrintList(head *ListNode) {
+	curr := head
 	for curr != nil {
 		fmt.Print(curr.Value)
 		fmt.Print("->")
